@@ -35,3 +35,9 @@ show_immediate_feedback,correct_answers,expls[BACKSPACE]anato[BACKSPACE]ions,sco
 git_commit_-m_[RSHIFT]'prompt-17_[RSHIFT]'quix[BACKSPACE]z[RSHIFT]'
 git_push
 allow_learners_to_save_favourite_heritage_pj[BACKSPACE]hotographs,descriptions_and_discoveries_for_later_viw[BACKSPACE]ewinggit_add_,[BACKSPACE].
+git_commit_-m_[RSHIFT]'prompt-18[RSHIFT]'[BACKSPACE]_feedback[RSHIFT]'
+git_push
+create_a_professional_registration_page_with_name,email,password_and_confirm_password_fieldsgit_add_.
+git_commit_-m_[RSHIFT]'prompt-19_saved[RSHIFT]'
+git_push
+create_a_secure_login_page_with_email,password,validation_and_logout_funcy[BACKSPACE]tionalitygit_add_.
