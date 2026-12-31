@@ -8,3 +8,8 @@ git_add_.
 git_commit_-m_[RSHIFT]'intial_set_up[RSHIFT]'
 git_branch_-[CAPSLOCK]M[CAPSLOCK]_main
 git_push_-u_origin_main
+git_pull_origin_main_--allow-unrealted-histories
+git_add_.
+git_commiy[BACKSPACE]t_-m[RSHIFT]'[BACKSPACE]_[RSHIFT]'intial_setup[RSHIFT]'
+git_push_-u_origin_main
+git_pull_--rebase_origin_main
