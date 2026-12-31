@@ -1,0 +1,400 @@
+{
+  "giza": {
+    "file": "./assets/images/giza.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+    "artist": "Ricardo Liberato",
+    "license": "CC BY-SA 2.0",
+    "bytes": 282173
+  },
+  "parthenon": {
+    "file": "./assets/images/parthenon.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+    "artist": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "bytes": 347181
+  },
+  "petra": {
+    "file": "./assets/images/petra.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury)_2,_Petra,_Jordan.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "bytes": 307102
+  },
+  "kiyomizu-dera": {
+    "file": "./assets/images/kiyomizu-dera.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_in_Kyoto-r.jpg",
+    "artist": "Oilstreet",
+    "license": "CC BY 2.5",
+    "bytes": 402290
+  },
+  "borobudur": {
+    "file": "./assets/images/borobudur.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg",
+    "artist": "Gunawan Kartapranata",
+    "license": "Public domain",
+    "bytes": 247527
+  },
+  "great-zimbabwe": {
+    "file": "./assets/images/great-zimbabwe.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great-Zimbabwe-2.jpg",
+    "artist": "Image taken by Jan Derk in 1997 in Zimbabwe.",
+    "license": "Public domain",
+    "bytes": 165946
+  },
+  "angkor-wat": {
+    "file": "./assets/images/angkor-wat.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_(129412079).jpeg",
+    "artist": "Kumiko Nakashima",
+    "license": "CC BY-SA 3.0",
+    "bytes": 250691
+  },
+  "lalibela": {
+    "file": "./assets/images/lalibela.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_03.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "bytes": 713983
+  },
+  "alhambra": {
+    "file": "./assets/images/alhambra.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patio_de_los_Leones_Alhambra_Granada.jpg",
+    "artist": "Mariaahernandez",
+    "license": "CC BY-SA 4.0",
+    "bytes": 138572
+  },
+  "chichen-itza": {
+    "file": "./assets/images/chichen-itza.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+    "artist": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "bytes": 230694
+  },
+  "machu-picchu": {
+    "file": "./assets/images/machu-picchu.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru.jpg",
+    "artist": "Pedro Szekely at https://www.flickr.com/photos/pedrosz/",
+    "license": "CC BY-SA 2.0",
+    "bytes": 421367
+  },
+  "brihadeeswarar": {
+    "file": "./assets/images/brihadeeswarar.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 221873
+  },
+  "taj-mahal": {
+    "file": "./assets/images/taj-mahal.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 258377
+  },
+  "konark": {
+    "file": "./assets/images/konark.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 409129
+  },
+  "khajuraho": {
+    "file": "./assets/images/khajuraho.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 309848
+  },
+  "hawa-mahal": {
+    "file": "./assets/images/hawa-mahal.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hawa_Mahal",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 520075
+  },
+  "qutub-minar": {
+    "file": "./assets/images/qutub-minar.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Qutb_Minar",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 416474
+  },
+  "mysore-palace": {
+    "file": "./assets/images/mysore-palace.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_Palace",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 226488
+  },
+  "red-fort": {
+    "file": "./assets/images/red-fort.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Red_Fort",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 213784
+  },
+  "meenakshi": {
+    "file": "./assets/images/meenakshi.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madurai,_India.jpg",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 253641,
+    "originalDimensions": "2589x1598"
+  },
+  "hampi": {
+    "file": "./assets/images/hampi.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 229688
+  },
+  "sanchi-stupa": {
+    "file": "./assets/images/sanchi-stupa.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sanchi_Stupa",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 593357
+  },
+  "ellora": {
+    "file": "./assets/images/ellora.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellora_Caves",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 578236
+  },
+  "kedarnath": {
+    "file": "./assets/images/kedarnath.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 564013
+  },
+  "rameswaram": {
+    "file": "./assets/images/rameswaram.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 494091
+  },
+  "somnath": {
+    "file": "./assets/images/somnath.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Somnath_Temple",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 312280
+  },
+  "jagannath-puri": {
+    "file": "./assets/images/jagannath-puri.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 351062
+  },
+  "shore-temple": {
+    "file": "./assets/images/shore-temple.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shore_Temple",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 271581
+  },
+  "kanchipuram-silk": {
+    "file": "./assets/images/kanchipuram-silk.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kanchipuram_silk_sari",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 446844
+  },
+  "banarasi-saree": {
+    "file": "./assets/images/banarasi-saree.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Banarasi_sari",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 149339
+  },
+  "pashmina": {
+    "file": "./assets/images/pashmina.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embroidered-pashmina-shawl.jpg",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 617558,
+    "originalDimensions": "4032x3024"
+  },
+  "patola": {
+    "file": "./assets/images/patola.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antique_Patan_Patola_Double_Ikat_Trade_Textile_courtesy_Wovensouls_Collection,_Singapore.jpg",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 1114927,
+    "originalDimensions": "4284x5712"
+  },
+  "chanderi": {
+    "file": "./assets/images/chanderi.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chanderi_sari",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 404186
+  },
+  "sambalpuri": {
+    "file": "./assets/images/sambalpuri.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sambalpuri_sari",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 866520
+  },
+  "muga-silk": {
+    "file": "./assets/images/muga-silk.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Muga_silk",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 389331
+  },
+  "pochampally": {
+    "file": "./assets/images/pochampally.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pochampally_sari",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 812327
+  },
+  "tanjore-painting": {
+    "file": "./assets/images/tanjore-painting.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thanjavur_painting",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 757062
+  },
+  "madhubani": {
+    "file": "./assets/images/madhubani.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madhubani_art",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 303737
+  },
+  "warli": {
+    "file": "./assets/images/warli.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Warli_painting",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 319715
+  },
+  "pattachitra": {
+    "file": "./assets/images/pattachitra.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artist_with_Odisha_Pattachitra_DSCN1052_01.jpg",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 640363,
+    "originalDimensions": "5184x3888"
+  },
+  "kalamkari": {
+    "file": "./assets/images/kalamkari.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kalamkari",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 323654
+  },
+  "pichwai": {
+    "file": "./assets/images/pichwai.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pichhwai",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 853130
+  },
+  "mysore-painting": {
+    "file": "./assets/images/mysore-painting.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_5,_Mysore_17.jpg",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 342095,
+    "originalDimensions": "4160x3120"
+  },
+  "kalighat": {
+    "file": "./assets/images/kalighat.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kalighat_painting",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 641143
+  },
+  "rani-ki-vav": {
+    "file": "./assets/images/rani-ki-vav.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 438294
+  },
+  "hoysaleswara": {
+    "file": "./assets/images/hoysaleswara.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoysaleswara_Temple",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 393392
+  },
+  "channapatna": {
+    "file": "./assets/images/channapatna.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Channapatna_toys",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 444935
+  },
+  "blue-pottery": {
+    "file": "./assets/images/blue-pottery.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blue_pottery_of_Jaipur",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 298297
+  },
+  "bankura-horse": {
+    "file": "./assets/images/bankura-horse.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bankura_horse",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 594283
+  },
+  "kundan-jewellery": {
+    "file": "./assets/images/kundan-jewellery.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kundan",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 233200
+  },
+  "temple-jewellery": {
+    "file": "./assets/images/temple-jewellery.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bangle",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 302240
+  },
+  "chola-bronze": {
+    "file": "./assets/images/chola-bronze.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chola_art_and_architecture",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 291988
+  },
+  "bharatanatyam": {
+    "file": "./assets/images/bharatanatyam.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bharatanatyam_dance_performance_at_the_Khajuraho_Dance_Festival_2026_009.jpg",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 310756,
+    "originalDimensions": "3561x3045"
+  },
+  "kathakali": {
+    "file": "./assets/images/kathakali.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kathakali",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 281778
+  },
+  "sitar-music": {
+    "file": "./assets/images/sitar-music.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sitar",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 124895
+  },
+  "kolam": {
+    "file": "./assets/images/kolam.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kolam",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC / Wikimedia Commons",
+    "bytes": 383774
+  }
+}

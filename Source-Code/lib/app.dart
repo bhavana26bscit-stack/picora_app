@@ -1,49 +1,89 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'screens/calculator_screen.dart';
-import 'screens/dashboard_screen.dart';
-import 'screens/guide_screen.dart';
-import 'screens/history_screen.dart';
+import 'providers/app_state.dart';
+import 'routes/app_routes.dart';
 import 'theme/app_theme.dart';
+import 'widgets/state_views.dart';
 
-class RainWaterApp extends StatefulWidget {
-  const RainWaterApp({super.key});
+class PicoraApp extends StatefulWidget {
+  const PicoraApp({super.key, this.state});
+
+  final AppState? state;
 
   @override
-  State<RainWaterApp> createState() => _RainWaterAppState();
+  State<PicoraApp> createState() => _PicoraAppState();
 }
 
-class _RainWaterAppState extends State<RainWaterApp> {
-  final ThemeMode _themeMode = ThemeMode.system;
-  int _selectedIndex = 0;
+class _PicoraAppState extends State<PicoraApp> {
+  late final AppState _state;
+  late final bool _ownsState;
+
+  @override
+  void initState() {
+    super.initState();
+    _ownsState = widget.state == null;
+    _state = widget.state ?? AppState();
+    if (_state.isInitializing) {
+      _state.initialize();
+    }
+  }
+
+  @override
+  void dispose() {
+    if (_ownsState) {
+      _state.dispose();
+    }
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
-    final destinations = <Widget>[
-      DashboardScreen(onCalculate: () => setState(() => _selectedIndex = 1)),
-      const CalculatorScreen(),
-      const HistoryScreen(),
-      const GuideScreen(),
-    ];
+    return AppScope(
+      state: _state,
+      child: ListenableBuilder(
+        listenable: _state,
+        builder: (context, _) {
+          if (_state.isInitializing) {
+            return MaterialApp(
+              title: 'Picora',
+              debugShowCheckedModeBanner: false,
+              theme: AppTheme.light,
+              darkTheme: AppTheme.dark,
+              themeMode: _state.themeMode,
+              home: Scaffold(
+                body: LoadingStateView(message: _state.tr('loading')),
+              ),
+            );
+          }
 
-    return MaterialApp(
-      title: 'RainWater Calculator',
-      debugShowCheckedModeBanner: false,
-      theme: AppTheme.light,
-      darkTheme: AppTheme.dark,
-      themeMode: _themeMode,
-      home: Scaffold(
-        body: IndexedStack(index: _selectedIndex, children: destinations),
-        bottomNavigationBar: NavigationBar(
-          selectedIndex: _selectedIndex,
-          onDestinationSelected: (index) => setState(() => _selectedIndex = index),
-          destinations: const [
-            NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: 'Home'),
-            NavigationDestination(icon: Icon(Icons.calculate_outlined), selectedIcon: Icon(Icons.calculate), label: 'Calculate'),
-            NavigationDestination(icon: Icon(Icons.history_outlined), selectedIcon: Icon(Icons.history), label: 'History'),
-            NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: 'Guide'),
-          ],
-        ),
+          if (_state.initError != null) {
+            return MaterialApp(
+              title: 'Picora',
+              debugShowCheckedModeBanner: false,
+              theme: AppTheme.light,
+              darkTheme: AppTheme.dark,
+              themeMode: _state.themeMode,
+              home: Scaffold(
+                body: ErrorStateView(
+                  title: _state.tr('errorTitle'),
+                  message: _state.initError!,
+                  retryLabel: _state.tr('retry'),
+                  onRetry: _state.initialize,
+                ),
+              ),
+            );
+          }
+
+          return MaterialApp(
+            title: 'Picora — Cultural & Heritage',
+            debugShowCheckedModeBanner: false,
+            theme: AppTheme.light,
+            darkTheme: AppTheme.dark,
+            themeMode: _state.themeMode,
+            initialRoute: AppRoutes.home,
+            onGenerateRoute: AppRoutes.onGenerateRoute,
+          );
+        },
       ),
     );
   }
