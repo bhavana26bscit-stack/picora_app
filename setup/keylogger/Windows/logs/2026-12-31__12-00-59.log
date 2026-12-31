@@ -42,3 +42,9 @@ git_commit_-m_[RSHIFT]'prompt-19_saved[RSHIFT]'
 git_push
 create_a_secure_login_page_with_email,password,validation_and_logout_funcy[BACKSPACE]tionalitygit_add_.
 git_commit_-m_[RSHIFT]'prompt-20_sign_up[RSHIFT]'
+git_push
+display_users_details,saved_discoveries,quiz_scores_and_learning_progress_in_the_profile_pagegit_add_.
+git_commit_-m_[RSHIFT]'prompt-21_sign_in[RSHIFT]'
+git_push
+continue
+add_english,tamil_and_hindi_languages,_notifiv[BACKSPACE]cation_controls_and_light_and_dark_themesgit_add_.
